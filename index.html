@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<title>GlobalStay</title>
+<link rel="icon" type="image/png" href="images/5-stars.png"> 
+</head>
+<body>
+
+
+    
+<!-- Grey with black text -->
+<nav class="navbar navbar-expand-sm bg-light fixed-top">
+  <ul class="navbar-nav">
+    
+    <a class="navbar-brand" href="#">
+    <img src="images/Blue And White Simple Hotel & Travel Logo1.png" alt="Logo" style="width:130px;  height: 60px;">
+  </a>
+    <li class="nav-item" >
+      <a class="nav-link"  href="#" >Home</a>
+    </li>
+    <li class="nav-item dropdown">
+      <a class="nav-link dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown">
+        Hotels
+      </a>
+      <div class="dropdown-menu">
+        <a class="dropdown-item " href="#">  By City</a>
+        <a class="dropdown-item" href="#">By Rating</a>
+        <a class="dropdown-item" href="#">By Price</a>
+        <a class="dropdown-item" href="#">Top Deals</a>
+        <a class="dropdown-item" href="#">Luxury Hotels</a>
+      </div>
+    </li>
+    <li class="nav-item   ">
+      <a class="nav-link" href="#">Offers</a>
+    </li>
+    <li class="nav-item  ">
+      <a class="nav-link" href="#">About Us</a>
+    </li>
+    <li class="nav-item   ">
+      <a class="nav-link" href="#"> Contact Us</a>
+    </li>
+  </ul>
+ 
+  <form class="form-inline" action="/action_page.php">
+    <input class="form-control mr-sm-2" type="text" placeholder="Search">
+    <button class="btn nav-btn mr-sm-2" type="submit">Search</button>
+    <button class="btn nav-btn"  type="submit">Login</button>
+  </form>
+</nav>
+<!-- ------------------------------------------------------------------------------- -->
+ 
+
+<div id="demo" class="carousel slide" data-ride="carousel">
+
+  <!-- Indicators -->
+  <ul class="carousel-indicators">
+    <li data-target="#demo" data-slide-to="0" class="active"></li>
+    <li data-target="#demo" data-slide-to="1"></li>
+    <li data-target="#demo" data-slide-to="2"></li>
+  </ul>
+
+  <!-- The slideshow -->
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/elimende-inagella-h1cjajmECUU-unsplash.jpg" alt="Los Angeles">
+      <div class="carousel-caption">
+    <h3>Where the Mountains Meet the Sea</h3>
+    <p>Coastal elegance and breathtaking views from the hilltop Irenona Hotel. Dive into the crystal clear waters or soak up the sun on the beautiful Mediterranean beach below. Your summer escape starts here.</p>
+    <button type="button" class="btn btn-outline-secondary">Explore More!</button>
+  </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/mick-tinbergen-6wlaFgeG7G4-unsplash.jpg" alt="Chicago">
+      <div class="carousel-caption">
+    <h3>A Slice of Mediterranean Paradise</h3>
+    <p>Coastal serenity meets hillside charm. Waking up to this view is the definition of a perfect getaway. Find us where the lush green slopes meet the crystal blue waters.</p>
+    <button type="button" class="btn btn-outline-secondary">Explore More!</button>
+  </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/pexels-grizzlybear-528427.jpg" alt="New York">
+      <div class="carousel-caption">
+    <h3>Where History Reflects</h3>
+    <p>Twilight magic at the riverside. The historic charm of our hotel, beautifully mirrored on the calm water below. Step across the ancient stone bridge and into a serene evening. Your quiet escape awaits. </p>
+    <button type="button" class="btn btn-outline-secondary">Explore More!</button>
+  </div>
+    </div>
+  </div>
+
+  <!-- Left and right controls -->
+  <a class="carousel-control-prev" href="#demo" data-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </a>
+  <a class="carousel-control-next" href="#demo" data-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </a>
+
+</div>
+<!-- ------------------------------------------------------------------------------- -->
+
+<div class="jumbotron">
+  <h3>Welcome to GlobalStay – Your Journey Starts Here</h3>
+  <p> connect you to over 500,000 hotels worldwide, offering the best rates, verified reviews, and instant booking confirmation. Forget the hassle; find your perfect stay with confidence and comfort in every click. Sit back, relax, and let us serve you excellence... fast!</p>
+   <button class="btn jum-btn nav-btn mr-sm-2" type="submit">Start Your Search</button>
+</div>
+<hr>
+<!-- ----------------------------------------------------------------------------------- -->
+
+
+<div class="jumbotron  jum-card">
+  <h3>Frequently Asked Questions</h3>
+  <p>Your questions answered. Find out why GlobalStay is the preferred choice for travelers worldwide. From booking tips to unique features, we cover it all to ensure your experience is smooth and enjoyable.</p>
+</div>
+<div id="accordion">
+
+  <div class="card">
+    <div class="card-header">
+      <a class="card-link" data-toggle="collapse" href="#collapseOne">
+        Why Book with GlobalStay?
+      </a>
+    </div>
+    <div id="collapseOne" class="collapse show" data-parent="#accordion">
+      <div class="card-body">
+        At GlobalStay, we pride ourselves on offering unbeatable prices, a vast selection of hotels, and exceptional customer service. Our user-friendly platform makes it easy to find and book your ideal accommodation, ensuring a seamless travel experience from start to finish.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <a class="collapsed card-link" data-toggle="collapse" href="#collapseTwo">
+        How to Find the Best Deals?
+      </a>
+    </div>
+    <div id="collapseTwo" class="collapse" data-parent="#accordion">
+      <div class="card-body">
+        To find the best deals on GlobalStay, simply enter your destination, travel dates, and preferences into our search engine. Use our filters to narrow down options by price, star rating, amenities, and more. Don't forget to check out our special offers and last-minute deals for extra savings!
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <a class="collapsed card-link" data-toggle="collapse" href="#collapseThree">
+          What Makes GlobalStay Different?
+        </a>
+      </div>
+      <div id="collapseThree" class="collapse" data-parent="#accordion">
+        <div class="card-body">
+          GlobalStay stands out for its commitment to customer satisfaction, extensive hotel network, and competitive pricing. We offer exclusive deals, verified reviews, and a secure booking process, ensuring that every traveler finds the perfect stay with confidence and ease.
+        </div>
+      </div>
+    </div>
+</div>
+<hr>
+<!-- --------------------------------------------------------------------------------------- -->
+
+<div class="jumbotron q-jumbo">
+  <h2 class="jum-q">What's Your Dream Destination Vibe?</h2>
+</div>
+<div class="  container-form">
+     <h5>Discover your perfect escape. Filter by city, nature, or relaxation</h5>  
+
+  <button type="button" class="btn vibe-btn btn-lg " data-toggle="modal" data-target="#vibeModal">
+  Find Your Vibe
+</button>
+
+<div class="modal" id="vibeModal">
+  <div class="modal-dialog modal-dialog-centered"> <div class="modal-content">
+
+      <div class="modal-header  text-white">
+        <h4 class="modal-title">
+          Choose Your Preferred Vibe
+        </h4>
+        <button type="button" class="close text-white" data-dismiss="modal">&times;</button>
+      </div>
+
+      <div class="modal-body text-center">
+        <p class="lead text-dark mb-4">Select the theme that defines your next trip:</p>
+        
+        <a href="#" class="btn btn-outline-secondary btn-lg w-100 mb-3 p-3">
+            <i class="fas fa-city mr-2"></i> Urban City Explorer
+            <small class="d-block text-dark">Vibrant life, shopping, and nightlife.</small>
+        </a>
+        
+        <a href="#" class="btn btn-outline-secondary btn-lg w-100 mb-3 p-3">
+            <i class="fas fa-tree mr-2"></i> Nature Retreat
+            <small class="d-block text-dark">Mountains, fresh air, and peaceful surroundings.</small>
+        </a>
+        
+        <a href="#" class="btn btn-outline-secondary btn-lg w-100 p-3">
+            <i class="fas fa-spa mr-2"></i> Relaxation Getaway
+            <small class="d-block text-dark">Beaches, spas, and wellness centers.</small>
+        </a>
+
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-secondary" data-dismiss="modal">Close</button>
+        <button type="button" class="btn questions-btn">Apply Filters</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+<form action="">
+  <input type="text" placeholder="Write Your Vibe:" >
+</form>
+</div>
+<hr>
+<!-- --------------------------------------------------------------------------------------- -->
+ <div class="jumbotron  q-jumbo">
+  <h2 class="jum-q">Which Amenity Can You Not Live Without?</h2>
+</div>
+<div class="   container-form">
+     <h5>Select your essentials. Find hotels that match your specific needs</h5>  
+
+  <button type="button" class="btn Amen-btn btn-lg" data-toggle="modal" data-target="#AmenitysModal">
+  Write Your Amenities
+</button>
+
+<div class="modal" id="AmenitysModal">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header  text-white">
+        <h4 class="modal-title">Select Essential Amenities</h4>
+        <button type="button" class="close text-white" data-dismiss="modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <p class="lead mb-4">Select all amenities you cannot live without:</p>
+        
+        <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" value="pool" id="checkPool">
+            <label class="form-check-label" for="checkPool">
+                <i class="fas fa-swimming-pool mr-2"></i> Swimming Pool
+            </label>
+        </div>
+        
+        <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" value="breakfast" id="checkBreakfast">
+            <label class="form-check-label" for="checkBreakfast">
+                <i class="fas fa-utensils mr-2"></i> Free Breakfast
+            </label>
+        </div>
+        
+        <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" value="wifi" id="checkWifi">
+            <label class="form-check-label" for="checkWifi">
+                <i class="fas fa-wifi mr-2"></i> Free High-Speed WiFi
+            </label>
+        </div>
+        
+        <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" value="gym" id="checkGym">
+            <label class="form-check-label" for="checkGym">
+                <i class="fas fa-dumbbell mr-2"></i> Fitness Center / Gym
+            </label>
+        </div>
+        
+        <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" value="pets" id="checkPets">
+            <label class="form-check-label" for="checkPets">
+                <i class="fas fa-paw mr-2"></i> Pet Friendly
+            </label>
+        </div>
+
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-secondary" data-dismiss="modal">Reset</button>
+        <button type="button" class="btn questions-btn">Show Matching Hotels</button>
+      </div>
+  </div>
+</div>
+</div>
+
+<form action="">
+  <input type="text" placeholder="Write More Amenities:" >
+</form>
+</div>
+<hr>
+<!-- --------------------------------------------------------------------------------------- -->
+ <div class="jumbotron  q-jumbo">
+  <h2 class="jum-q">How Flexible is Your Travel Schedule?</h2>
+</div>
+<div class=" container-form">
+  <h5>Secure your trip with peace of mind. Check our flexible options.</h5> 
+
+  <button type="button" class=" btn flex-btn btn-lg" data-toggle="modal" data-target="#flexibilityModal">
+    Check Flexibility
+  </button>
+
+  <div class="modal" id="flexibilityModal">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+
+        <div class="modal-header  text-white">
+          <h4 class="modal-title">Choose Your Booking Flexibility</h4>
+          <button type="button" class="close text-white" data-dismiss="modal">&times;</button>
+        </div>
+
+        <div class="modal-body text-center">
+          <p class="lead mb-4">Select the option that matches your planning style:</p>
+          
+          <a href="#" class="btn btn-outline-secondary btn-lg w-100 mb-3 p-3">
+              <i class="fas fa-handshake mr-2"></i> Free Cancellation
+              <small class="d-block text-dark">Book now and modify later without penalty.</small>
+          </a>
+          
+          <a href="#" class="btn btn-outline-secondary btn-lg w-100 mb-3 p-3">
+              <i class="fas fa-money-check-alt mr-2"></i> Book Now, Pay Later
+              <small class="d-block text-dark">Confirm your reservation and settle the payment closer to check-in.</small>
+          </a>
+          
+          <a href="#" class="btn btn-outline-secondary btn-lg w-100 p-3">
+              <i class="fas fa-tag mr-2"></i> Lowest Price Guaranteed
+              <small class="d-block text-dark">We ensure you get the best market price.</small>
+          </a>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary" data-dismiss="modal">View All Options</button>
+          <button type="button" class="btn questions-btn">Apply Filter</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <form action="">
+  <input type="text" placeholder="Write More:" >
+</form>
+</div>
+
+<hr>
+<!-- --------------------------------------------------------------------------------------- -->
+
+<div class="container-fluid  fixed_photo">
+</div>
+<!--  -------------------------------------------------------------------------------------- -->
+  <div class="jumbotron  q-jumbo">
+  <h2 class="jum-q">Featured Accommodations</h2>
+</div>
+
+<div class="container  mt-5 mb-5">
+<div class="row">
+  <div class="col-md-6 col-lg-3 mb-4">
+    <div class="card">
+  <img class="card-img-top   card-photo" src="images/Luxury Suite.jpeg" alt="Card image">
+  <div class="card-body d-flex flex-column">
+    <h4 class="card-title">Luxury Suite</h4>
+    <p class="card-text">Experience ultimate comfort in our spacious suites featuring premium amenities and a private terrace with a panoramic city view.</p>
+    <a href="#" class="btn featured-btn mt-auto">View Details!</a>
+  </div>
+</div></div>
+
+  <div class="col-md-6 col-lg-3 mb-4">
+     <div class="card" >
+  <img class="card-img-top   card-photo" src="images/Deluxe Sea View.jpeg" alt="Card image">
+  <div class="card-body  d-flex flex-column">
+    <h4 class="card-title">Deluxe Sea View</h4>
+    <p class="card-text">Wake up to the sound of waves. This room offers a direct view of the Mediterranean with modern decor and a king-size bed.</p>
+    <a href="#" class="btn featured-btn mt-auto">View Details!</a>
+  </div>
+</div>
+  </div>
+  <div class="col-md-6 col-lg-3 mb-4">
+     <div class="card" >
+  <img class="card-img-top   card-photo" src="images/Family Executive Room.jpeg" alt="Card image">
+  <div class="card-body d-flex flex-column">
+    <h4 class="card-title"> Family Suite</h4>
+    <p class="card-text">Perfectly designed for families, featuring interconnected rooms, a dedicated play area for kids, and extra lounge space.</p>
+    <a href="#" class="btn featured-btn mt-auto">View Details!</a>
+  </div>
+</div>
+  </div>
+  <div class="col">
+     <div class="card" >
+  <img class="card-img-top   card-photo" src="images/Standard Single Room.jpeg" alt="Card image">
+  <div class="card-body d-flex flex-column">
+    <h4 class="card-title">Single Suite</h4>
+    <p class="card-text">Ideal for solo travelers or business trips, offering a quiet workspace, reliable high-speed Wi-Fi, and a cozy comfortable atmosphere.</p>
+    <a href="#" class="btn featured-btn mt-auto">View Details!</a>
+  </div>
+</div>
+  </div>
+</div>
+
+
+
+<div class="row">
+  <div class="col-md-6 col-lg-3 mb-4">
+    <div class="card">
+  <img class="card-img-top   card-photo" src="images/Penthouse Apartment.jpeg" alt="Card image">
+  <div class="card-body  d-flex flex-column">
+    <h4 class="card-title">Penthouse Apartment</h4>
+    <p class="card-text">The height of luxury. A top-floor residence with a private pool, full kitchen, and 360-degree views of the skyline.</p>
+    <a href="#" class="btn featured-btn mt-auto">View Details!</a>
+  </div>
+</div></div>
+
+  <div class="col-md-6 col-lg-3 mb-4">
+     <div class="card" >
+  <img class="card-img-top   card-photo" src="images/hotel garden.jpeg" alt="Card image">
+  <div class="card-body d-flex flex-column">
+    <h4 class="card-title">Royal Garden Villa</h4>
+    <p class="card-text">The peak of serenity. A lush private sanctuary with a private entrance, gourmet kitchen, and 360-degree views of the garden.</p>
+   <a href="#" class="btn featured-btn mt-auto">View Details!</a>
+  </div>
+</div>
+  </div>
+  <div class="col-md-6 col-lg-3 mb-4">
+     <div class="card" >
+  <img class="card-img-top   card-photo" src="images/Economy Twin Room.jpeg" alt="Card image">
+  <div class="card-body d-flex flex-column">
+    <h4 class="card-title">Economy Twin Room</h4>
+    <p class="card-text">Great value and quality, with two comfortable single beds and essential amenities for a pleasant stay</p>
+    <a href="#" class="btn featured-btn mt-auto">View Details!</a>
+  </div>
+</div>
+  </div>
+  <div class="col-md-6 col-lg-3 mb-4">
+     <div class="card" >
+  <img class="card-img-top   card-photo" src="images/Honeymoon in Bora Bora, French Polynesia.jpeg" alt="Card image">
+  <div class="card-body d-flex flex-column">
+    <h4 class="card-title"> Honeymoon Special</h4>
+    <p class="card-text">Celebrate your love in a romantically decorated room with sparkling juice, breakfast in bed, and spa access</p>
+    <a href="#" class="btn featured-btn mt-auto">View Details!</a>
+  </div>
+</div>
+  </div>
+</div>
+</div>
+<!-- ------------------------------------------------------------------------------------------------------ -->
+ <div class="container-fluid  fixed_photo">
+</div>
+<!-- ------------------------------------------------------------------------------------------------------ -->
+<div class="jumbotron  q-jumbo">
+  <h2 class="jum-q">Our Leadership Team</h2>
+</div>
+
+<div class="container   mamegers-section">
+  <div class="row">
+    <div class="col-md-6 col-lg-4 mb-4">
+    <div class="card  manager-card" >
+  <img class="card-img-top" src="images/Salem Mohamed.jpeg" alt="Card image">
+  <div class="card-img-overlay">
+    <h4 class="card-title  per-name">Eng. Salem Mohamed</h4>
+    <p class="card-text  per-job">Chief Executive Officer (CEO)</p>
+    <a href="#" class="btn connect-btn">Connect With </a>
+  </div>
+</div>
+    </div>
+
+
+ <div class="col-md-6 col-lg-4 mb-4">
+    <div class="card  manager-card" >
+  <img class="card-img-top" src="images/mohamed idaly.jpeg" alt="Card image">
+  <div class="card-img-overlay">
+    <h4 class="card-title   per-name">Eng. Mohamed Ilady</h4>
+    <p class="card-text per-job ">Chief Operating Officer (COO)</p>
+     <a href="#" class="btn connect-btn">Connect With </a>
+  </div>
+</div>
+    </div>
+
+    <div class="col-md-6 col-lg-4 mb-4">
+    <div class="card  manager-card" >
+  <img class="card-img-top" src="images/ahmed fathy.jpeg" alt="Card image">
+  <div class="card-img-overlay">
+    <h4 class="card-title  per-name">Eng. Amgad Fathy</h4>
+    <p class="card-text  per-job  ">Chief Technology Officer (CTO)</p>
+     <a href="#" class="btn connect-btn">Connect With </a>
+  </div>
+</div>
+    </div>
+  </div>
+</div>
+<!-- ------------------------------------------------------------------------------------- -->
+<div class="jumbotron  q-jumbo">
+  <h2 class="jum-q">Crafting Your Perfect Getaway</h2>
+</div>
+
+<div class="container mt-5">
+
+    <div class="row align-items-center mb-5 custom-hotel-row">
+        <div class="col-md-7 card-body-text">
+            <p class="text-gold">Exclusive Stay</p>
+            <h2 class="fw-bold mb-3  card-tit">Luxury Oceanfront Suites</h2>
+            <p class="text-muted">Experience the absolute pinnacle of coastal luxury in our signature oceanfront suites. Each room is meticulously designed with contemporary elegance, featuring expansive private balconies, marble bathrooms, and breathtaking 180-degree views of the azure horizon. Whether you are planning a romantic getaway or a peaceful personal retreat, our suites provide the perfect sanctuary for relaxation and rejuvenation</p>
+            <button class="btn btn-global">Book Now  <i class="fa-solid fa-file-signature"></i></button>
+        </div>
+        <div class="col-md-5 p-0">
+            <img src="images/hor card1.jpeg" class="angled-img-right" style="height: 493px;" alt="Luxury Suite">
+        </div>
+    </div>
+
+    <div class="row align-items-center mb-5 custom-hotel-row">
+        <div class="col-md-5 p-0 order-last order-md-first">
+            <img src="images/hor card2.jpeg" class="angled-img-left" style="height: 493px;" alt="Spa">
+        </div>
+        <div class="col-md-7 card-body-text">
+            <p class="text-gold">Relaxation</p>
+            <h2 class="fw-bold mb-3   card-tit">World-Class Spa & Wellness</h2>
+            <p class="text-muted">Rejuvenate your mind, body, and spirit at our award-winning wellness center. Our spa offers an extensive menu of bespoke treatments, ranging from traditional holistic massages to cutting-edge hydrotherapy and revitalizing skin care. Surrounded by a tranquil atmosphere and guided by expert therapists, you will embark on a journey of total serenity that leaves you feeling refreshed and completely renewed.</p>
+            <button class="btn btn-global">Explore Spa  <i class="fa-solid fa-spa"></i></button>
+        </div>
+    </div>
+
+    <div class="row align-items-center mb-5 custom-hotel-row">
+        <div class="col-md-7 card-body-text">
+            <p class="text-gold">Fine Dining</p>
+            <h2 class="fw-bold mb-3   card-tit">Gourmet Culinary Experience</h2>
+            <p class="text-muted">Embark on an extraordinary culinary journey and savor exquisite flavors from across the globe at our signature restaurants. Our world-class, Michelin-starred chefs utilize only the finest locally sourced and seasonal ingredients to craft unforgettable dining moments. From intimate candlelit dinners to vibrant breakfast buffets, every meal is a masterpiece designed to delight even the most discerning palate.</p>
+            <button class="btn btn-global">View Menu   <i class="fa-solid fa-book-open"></i></button>
+        </div>
+        <div class="col-md-5 p-0">
+            <img src="images/hor card3.jpeg" class="angled-img-right" style="height: 473px;" alt="Dining">
+        </div>
+    </div>
+
+    <div class="row align-items-center mb-5 custom-hotel-row">
+        <div class="col-md-5 p-0 order-last order-md-first">
+            <img src="images/hor card4.jpeg" class="angled-img-left" style="height: 493px;" alt="Meetings">
+        </div>
+        <div class="col-md-7 card-body-text">
+            <p class="text-gold">Events & Business</p>
+            <h2 class="fw-bold mb-3   card-tit">Modern Meeting Spaces</h2>
+            <p class="text-muted">Host your next high-profile corporate event, international conference, or grand celebration in our state-of-the-art facilities. We offer versatile, sun-lit venues equipped with the latest high-end technology and seamless connectivity. Our dedicated professional planning team is always on hand to provide tailor-made services and meticulous attention to detail, ensuring that every event you host is a resounding success.</p>
+            <button class="btn btn-global">Request Quote  <i class="fa-solid fa-handshake"></i></button>
+        </div>
+    </div>
+
+</div>
+
+<!-- ---------------------------------------------------------------------------------------------------- -->
+
+<section class="social-links-section py-5">
+  <div class="jumbotron  q-jumbo">
+  <h2 class="jum-q">Connect With Us</h2>
+</div>
+    <div class="container">
+        <div class="row text-center">
+            
+            <div class="col-md-3 col-sm-6 mb-4">
+                <div class="subscribe-card">
+                    <p class="sub-text">Subscribe Now</p>
+                    <div class="icon-box">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <a href="#" class="link-btn">Go To Link</a>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6 mb-4">
+                <div class="subscribe-card">
+                    <p class="sub-text">Subscribe Now</p>
+                    <div class="icon-box">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                    <a href="#" class="link-btn">Go To Link</a>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6 mb-4">
+                <div class="subscribe-card">
+                    <p class="sub-text">Subscribe Now</p>
+                    <div class="icon-box">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </div>
+                    <a href="#" class="link-btn">Go To Link</a>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6 mb-4">
+                <div class="subscribe-card">
+                    <p class="sub-text">Subscribe Now</p>
+                    <div class="icon-box">
+                        <i class="fa-brands fa-twitter"></i>
+                    </div>
+                    <a href="#" class="link-btn">Go To Link</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<hr>
+<!-- ---------------------------------------------------------------------------------------------------- -->
+<footer class="footer-section py-5 text-white">
+    <div class="container">
+        <div class="row text-center">
+            
+            <div class="col-md-4 mb-4">
+                <div class="footer-icon-circle mb-3">
+                    <i class="fa-solid fa-headset"></i> 
+                </div>
+                <h5 class="footer-heading">Connect With Us</h5>
+                <hr class="footer-line mx-auto">
+                <ul class="list-unstyled footer-links">
+                    <li><i class="fa-solid fa-phone-volume me-2"></i> Support: +20 100 000 000</li>
+                    <li><i class="fa-solid fa-map-location-dot me-2"></i> Headquarters: Cairo, Egypt</li>
+                    <li><i class="fa-solid fa-envelope-open-text me-2"></i> Email: globalstay@info.com</li>
+                </ul>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="footer-icon-circle mb-3">
+                    <i class="fa-solid fa-compass"></i> 
+                </div>
+                <h5 class="footer-heading">Explore More</h5>
+                <hr class="footer-line mx-auto">
+                <ul class="list-unstyled footer-links">
+                    <li><a href="#"><i class="fa-solid fa-chevron-right small me-1"></i> Our Heritage</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right small me-1"></i> Privacy & Terms</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right small me-1"></i> Special Member Offers</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="footer-icon-circle mb-3">
+                    <i class="fa-solid fa-gem"></i> 
+                </div>
+                <h5 class="footer-heading">Our Philosophy</h5>
+                <hr class="footer-line mx-auto">
+                <ul class="list-unstyled footer-links">
+                    <li><a href="">Excellence in Hospitality</a></li>
+                    <li><a href="">Crafting Unique Memories</a></li>
+                    <li><a href="">Global Standards, Local Soul</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="row mt-4">
+            <div class="col-12 text-center">
+                <div class="footer-bottom-line mb-4"></div>
+                <p class="copyright-text">
+                    © 2026 <span class="text-white fw-bold">GlobalStay</span>. All Rights Reserved. <br>
+                    <span class="designer-credit">Designed with Passion By Eng/ Shahd Mohamed Roshdy</span>
+                </p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<div class="social-sidebar d-flex flex-column">
+    <a href="#" class="social-link facebook"><i class="fa-brands fa-facebook-f"></i></a>
+    <a href="#" class="social-link twitter"><i class="fa-brands fa-twitter"></i></a>
+    <a href="#" class="social-link whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
+    <a href="#" class="social-link instagram"><i class="fa-brands fa-instagram"></i></a>
+    <a href="#" class="social-link linkedin"><i class="fa-brands fa-linkedin-in"></i></a>
+</div>
+
+ <!-- jQuery library -->
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+
+<!-- Popper JS -->
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+
+<!-- Latest compiled JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
